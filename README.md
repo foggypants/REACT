@@ -48,6 +48,8 @@ evolution-simulator/
 ## Screenshots
 
 <img width="1919" height="972" alt="image" src="https://github.com/user-attachments/assets/648b04c5-4225-4fe0-ba4a-2399471fe37f" />
+<img width="1919" height="972" alt="image" src="https://github.com/user-attachments/assets/8b3c6bd0-b07c-4265-b0c4-59d0bd8acffc" />
+
 
 
 ## Setup Instructions
